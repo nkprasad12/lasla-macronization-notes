@@ -1,0 +1,6 @@
+# LASLA data (CC BY-NC-SA) and anything derived from it
+/cicero/
+/docs/
+/out*/
+/*.zip
+.DS_Store
