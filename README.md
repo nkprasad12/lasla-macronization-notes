@@ -75,7 +75,13 @@ Helpers: `crunch_words.ts <word>...` prints every Morceus analysis of a word,
 `check_hidden_quantity.ts` spot-checks long vowels in heavy syllables.
 
 The reports describe Morceus as of September 2026 (morcus-net `2d2536a4`). Later
-versions give slightly different counts and samples.
+versions give slightly different counts: in December 2026 (`a511a264`), 447,525
+tokens had exactly one reading, against 447,470 in the reports.
+
+The lists of audited words are not in this repo (see the license note below), but
+the findings are in [`reports/step6_audit.md`](reports/step6_audit.md). To
+recreate the exact lists, run the commands above with morcus-net at `2d2536a4`;
+other versions may draw different samples.
 
 ## Not done yet
 
